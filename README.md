@@ -10,7 +10,7 @@
 
 **Rule-based cart and checkout fees for Adobe Commerce, built as an App Builder app.**
 
-Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Foundations (CCAR-F).
+Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Professional (CCAR-P) and Foundations (CCAR-F).
 
 [Quick start](#quick-start) · [Screenshots](#screenshots) · [Documentation](#documentation) · [Rule format](docs/rules.md) · [Storefront kit](storefront/README.md) · [Contributing](CONTRIBUTING.md)
 
